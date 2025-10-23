@@ -1,3 +1,4 @@
+/*calcular a area de uma sala em m2*/
 #include <stdio.h>
 #include <stdlib.h>
  int main() {
